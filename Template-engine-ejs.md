@@ -35,7 +35,7 @@ Setting Ejs as template engine
 
 **Rendering a page **
 
-I made an ejs file and rendered this with a router. You can also use app.get for the routes. But after learning going deeper into it i decided to use router. You will find more on how routing works here
+I made an ejs file and rendered this with a router. You can also use app.get for the routes. But after learning going deeper into it i decided to use router. You will find more on how routing works [here](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/Routing)
 
 ![image](https://user-images.githubusercontent.com/90154152/227794125-f4bf9261-4f22-49e3-b081-46943b8d1b29.png)
 
