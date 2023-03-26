@@ -7,6 +7,18 @@ Ejs is a templating engine used by Nodejs. It is a simpple language that is used
 - Injects data into an html template on the client side.
 - Helps to embed Js into html 
 
+### Syntaxes for ejs 
+
+* <% 'Scriptlet' tag, for control-flow, no output
+* <%_ ‘Whitespace Slurping’ Scriptlet tag, strips all whitespace before it
+* <%= Outputs the value into the template (HTML escaped)
+* <%- Outputs the unescaped value into the template
+* <%# Comment tag, no execution, no output
+* <%% Outputs a literal '<%'
+* %> Plain ending tag
+* -%> Trim-mode ('newline slurp') tag, trims following newline
+* _%> ‘Whitespace Slurping’ ending tag, removes all whitespace after it
+
 
 ## How to use Ejs? 
 
@@ -42,9 +54,12 @@ I made an ejs file and rendered this with a router. You can also use app.get for
 
 
 
+## Include . For each function
+
+The include call requires the filename option. In my project i wanted to have all the headers on the all the pages so i made a different ejs file for the header and head and included it in all my pages. 
 
 
-
+![image](https://user-images.githubusercontent.com/90154152/227795907-d50726d8-48c1-45a7-8b59-6c54da1cec24.png)
 
 
 
