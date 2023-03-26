@@ -24,9 +24,10 @@ Inside my router i created a file called post.js which will handle all routes. I
 
 **Step 2**
 
-This is how the request will be handled. This is my aboutpage 
+This is how the request will be handled. This is my file for all my routes, my homepage, overviewpage and about page;
 
-![image](https://user-images.githubusercontent.com/90154152/227795043-80a03a38-4606-4305-ada7-ee52f1e8b81f.png)
+![image](https://user-images.githubusercontent.com/90154152/227795502-4ab28b64-ea66-48a1-8991-34e994078bbd.png)
+
 
 Step 3
 
