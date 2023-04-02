@@ -45,6 +45,41 @@ Progressive web apps (PWAs) are a type of web application that is designed to wo
 
 
 ## Implementing service worker
+ The next to making a progressive web app is to implement a service worker in your app. 
+
+### What is a service worker 
+
+A service worker is a js file that  acts as proxy between the web application a
+
+
+**What does a sercive worker offer?**
+
+### Step to creating a service worker
+
+**1. Create a service worker**
+  
+   I created a service worker file and place it in the root directory of my website. 
+
+**2. Register Service worker**
+
+  I created another file and named it register.js. In this file i registered service worker 
+   by using the `navigator.serviceWorker.register()` method. This method takes the path to 
+  your 
+  service worker file and returns a promis. With the include method i added this file in the 
+ root of all my pages. 
+
+   
+   <img width="634" alt="image" src="https://user-images.githubusercontent.com/90154152/229360537-5672b2ae-df31-4773-97ae-c43a6f669aed.png">
+
+**3. Install Service worker**
+  The next step is installing the service worker. I installed the service worker by using the install method and
+
+
+
+
+
+
+
 
 
 
