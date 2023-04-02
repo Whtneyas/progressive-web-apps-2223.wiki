@@ -71,8 +71,34 @@ A service worker is a js file that  acts as proxy between the web application a
    
    <img width="634" alt="image" src="https://user-images.githubusercontent.com/90154152/229360537-5672b2ae-df31-4773-97ae-c43a6f669aed.png">
 
-**3. Install Service worker**
-  The next step is installing the service worker. I installed the service worker by using the install method and
+**3. Install Service worker / Caching**
+
+  The next step is installing the service worker. I installed the service worker by using the 
+   **install method** .In the install function I cached the assets I will need when the app is 
+   offline. With the `addAll()` i added the assets by creating a variable called 
+   **StaticCacheName** and called it in the function. The assets then appears in the browser when 
+   you go to application and choose cache storage. I also disabled the cache storage in the browser so that I can create a new cache storage. The difference between the **cache storage** of the browser and the cache storage I created is that with the cache storage in the browser you don't have control over which files it should cache and with the cache i created you can choose which files you want to cache. 
+
+
+   <img width="631" alt="image" src="https://user-images.githubusercontent.com/90154152/229373239-b03a1d9f-ae58-4bd4-a675-73fe4580f762.png">t24u6r
+
+**Dynamic caching in the fetch event.** 
+
+i created a variable called dynamicCache. This happens in the fetch function. Whenever the user nagivate through the app, de url automatically saves in the dynamic cache. With this function the user can also naviagte through the app when offline.
+<img width="478" alt="image" src="https://user-
+
+images.githubusercontent.com/90154152/229374299-4d948b7b-76d2-4c53-806d-f3746e0c5d69.png">
+
+
+**Deleting of old caches using the activate events**
+Whenever changes are made in the cached assets, the old cache gets deleted and show the new version of the cache. This function deletes all the old caches and updates the new cache. s
+
+
+<img width="491" alt="image" src="https://user-images.githubusercontent.com/90154152/229374646-b2199412-856e-4553-b093-4c81ff352806.png">
+
+
+
+
 
 
 
