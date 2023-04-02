@@ -7,4 +7,4 @@
 * [Build tools - sass](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/Tooling)
 * [Template engine - EJS](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/Template-engine-ejs)
 * [Routing](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/Routing)
-* 
+* [service worker](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/service-worker)
