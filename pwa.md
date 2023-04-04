@@ -91,6 +91,7 @@ images.githubusercontent.com/90154152/229374299-4d948b7b-76d2-4c53-806d-f3746e0c
 
 
 **Deleting of old caches using the activate events**
+
 Whenever changes are made in the cached assets, the old cache gets deleted and show the new version of the cache. This function deletes all the old caches and updates the new cache. s
 
 
