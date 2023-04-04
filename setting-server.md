@@ -51,6 +51,9 @@ app.listen(port, () => {
 Finally, start your server by running the command node app.js in your command prompt or terminal. This will start your Express.js server and listen for incoming connections on port 3000.
 
 
+# THIS IS HOW I BUILT MY SERVER USING NODE SERVER.JS!!!!!!
+
+
 
 
 
