@@ -10,6 +10,7 @@ How  do i test my performances of my application?
 To be able to test my performances. I used the dev tools in my chrome browser to execute this performances. In the dev tools you will find the lighthouse, in the lighthouse you can find the overview of your performances.
 
 ### Accessibility testing.
+
 The headings are not in good order so 1 had to fix this. After changing it i still had the same percentage.
 
 <img width="763" alt="image" src="https://user-images.githubusercontent.com/90154152/229907868-3b947377-218c-43ba-8fcf-6bbaa9a69581.png">
@@ -34,6 +35,16 @@ After minifying my html i got a 100% performance
 
 
 <img width="622" alt="image" src="https://user-images.githubusercontent.com/90154152/229918877-63193cc2-dc90-4ed2-b604-f50b0cc30e43.png">
+
+
+### Caching control 
+
+Caching control is a way to make websites load faster by telling web browsers how long to store images and pages on your computer so they don't need to be downloaded again every time you visit a website. Developers can specify how long to store these items and when to remove them using special instructions called HTTP headers. This helps make websites load faster and reduces the amount of data that needs to be sent over the internet.The code iused to ensure that this happens is . 
+
+   let options = { maxAge: '2y' }
+   app.use(express.static('public', options))
+
+
 
 
 
