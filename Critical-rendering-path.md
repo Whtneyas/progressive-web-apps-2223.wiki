@@ -16,7 +16,8 @@ The headings are not in good order so 1 had to fix this. After changing it i sti
 
 Minimising css - Css-Minify '
 
-CSS minify extension typically works by analyzing the CSS file and removing any unnecessary spaces, line breaks, and comments. It also sometimes shortens or renames class and ID names to further reduce file size. The resulting file may be more difficult to read and edit for humans, but it is faster to download and parse for web browsers.
+CSS minify extension typically works by analyzing the CSS file and removing any unnecessary spaces, line breaks, and comments. It also sometimes shortens or renames class and ID names to further reduce file size. I installed this extension form vscode and with ctrl + shift i opened the command panel and searched for the extension and by clicking on it i get a ccopy of the minified css in my css folder 
+
 
 
 
