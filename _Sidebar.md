@@ -8,3 +8,4 @@
 * [Template engine - EJS](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/Template-engine-ejs)
 * [Routing](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/Routing)
 * [PWA](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/pwa)
+* [Critical rendering path](https://github.com/Whtneyas/progressive-web-apps-2223/wiki/Critical-rendering-path)
